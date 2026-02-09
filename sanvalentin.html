@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Para Ti 💖</title>
+
+<style>
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg,#ffb6c1,#ffe4e1);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.card{
+    background:white;
+    border-radius:20px;
+    width:90%;
+    max-width:420px;
+    text-align:center;
+    padding:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,.2);
+}
+
+img{
+    width:200px;
+    margin:10px 0;
+}
+
+button{
+    background:#ff69b4;
+    border:none;
+    color:white;
+    padding:12px 22px;
+    border-radius:20px;
+    font-size:16px;
+    cursor:pointer;
+    margin-top:10px;
+}
+
+button:hover{
+    background:#ff1493;
+}
+
+.hidden{
+    display:none;
+}
+
+.carta{
+    text-align:left;
+    font-size:14px;
+    margin-top:10px;
+}
+
+.pregunta{
+    text-align:center;
+    font-size:18px;
+    font-weight:bold;
+    margin-top:15px;
+    color:#ff1493;
+}
+
+.botones{
+    display:flex;
+    justify-content:center;
+    gap:10px;
+    margin-top:15px;
+}
+
+#respuesta{
+    margin-top:20px;
+}
+
+#respuesta img{
+    width:180px;
+}
+
+#mensajeFinal{
+    font-size:18px;
+    font-weight:bold;
+    color:#ff1493;
+    margin-top:10px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- PANTALLA INICIAL -->
+<div class="card" id="inicio">
+    <h2>💝 Para alguien muy especial 💝</h2>
+    <img src="hellokitty.png" alt="Hello Kitty">
+    <button onclick="abrirCarta()">Abrir 💌</button>
+</div>
+
+<!-- CARTA -->
+<div class="card hidden" id="carta">
+    <h2>💖 Mi amor 💖</h2>
+
+    <div class="carta">
+        Hola mi princesa hermosa mía, te quería decir que te amo demasiado con todo mi corazón y que me has dado unos años de mi vida hermosos contigo que eres lo mejor que he tenido en mi vida.
+        <br><br>
+        Eres un regalo el cual Dios me dio y no pienso soltarlo por nada de este mundo prefiero arreglar esto 50000 veces y que nunca termine a dejarte ir porque te adoro con todo mi alma como no tienes idea.
+        <br><br>
+        A veces cuando me siento estresado o demás me acuerdo de momentos los cuales me diste mucha gracia o me sentí feliz y me río o me pongo feliz y ahí me doy cuenta que eres tú a quien quiero para el resto de mi vida.
+        <br><br>
+        Podemos pelear y siempre decirnos de todo que al final del día solo somos tú y yo y nadie más eres lo que más amo en este mundo eres una novia increíble conmigo eres lo mejor que pude desear.
+        <br><br>
+        Mi vida no ha sido muy fácil la verdad me han pasado demasiadas cosas malas pero si tuve que pasar todo eso para merecerte a ti lo volvería a vivir un millón de veces.
+        <br><br>
+        No tienes idea de cómo te amo mi amor.
+    </div>
+
+    <div class="pregunta">
+        💖 ¿Quisieras ser mi San Valentín? 💖
+    </div>
+
+    <div class="botones">
+        <button onclick="mostrarRespuesta()">Sí 💕</button>
+        <button onclick="mostrarRespuesta()">Obvio que sí 😍</button>
+    </div>
+
+    <!-- RESPUESTA FINAL -->
+    <div id="respuesta" class="hidden">
+        <img src="amor.png" alt="Amor">
+        <div id="mensajeFinal">
+            Muchas gracias mi amor la pasaremos lindo ❤
+        </div>
+    </div>
+</div>
+
+<script>
+function abrirCarta(){
+    document.getElementById("inicio").classList.add("hidden");
+    document.getElementById("carta").classList.remove("hidden");
+}
+
+function mostrarRespuesta(){
+    document.getElementById("respuesta").classList.remove("hidden");
+}
+</script>
+
+</body>
+</html>
